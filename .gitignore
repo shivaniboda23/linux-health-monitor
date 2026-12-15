@@ -1,0 +1,26 @@
+venv/
+__pycache__/
+*.pyc
+health_log.csv
+report.txt
+
+
+# Local environments and caches
+.venv/
+*.pyo
+.pytest_cache/
+
+# Private reports and credentials
+*.csv
+reports/
+logs/
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
